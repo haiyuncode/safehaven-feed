@@ -1,7 +1,16 @@
 {
   "topic": "narcissism",
-  "generatedAt": "2026-11-29T14:49:49.806Z",
+  "generatedAt": "2026-11-29T23:33:48.607Z",
   "videos": [
+    {
+      "id": "yt:video:xoSTrPCEYvQ",
+      "title": "When a Narcissistic Boss Gets a Second Chance",
+      "videoId": "xoSTrPCEYvQ",
+      "channel": "DoctorRamani",
+      "publishedAt": "2026-11-29T17:10:16.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/xoSTrPCEYvQ/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:mF_3gKpVcFI",
       "title": "Nedra Glover Tawwab: How to Set Boundaries With People Who Don't Respect Them",
@@ -126,15 +135,6 @@
       "channel": "DoctorRamani",
       "publishedAt": "2026-11-02T16:00:34.000Z",
       "thumbnail": "https://i.ytimg.com/vi/p0yXjMl8Q5Y/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:0-2fKWIZMFI",
-      "title": "The INSIDIOUS way narcissists betray you",
-      "videoId": "0-2fKWIZMFI",
-      "channel": "DoctorRamani",
-      "publishedAt": "2026-10-31T19:21:52.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/0-2fKWIZMFI/hqdefault.jpg",
       "tags": []
     },
     {

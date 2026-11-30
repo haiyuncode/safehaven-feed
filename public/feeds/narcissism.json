@@ -1,7 +1,16 @@
 {
   "topic": "narcissism",
-  "generatedAt": "2026-11-30T05:27:22.148Z",
+  "generatedAt": "2026-11-30T17:55:59.105Z",
   "videos": [
+    {
+      "id": "yt:video:J1tkixBg8cQ",
+      "title": "What Did the Narcissist Ruin for You?",
+      "videoId": "J1tkixBg8cQ",
+      "channel": "DoctorRamani",
+      "publishedAt": "2026-11-30T16:00:09.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/J1tkixBg8cQ/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:xoSTrPCEYvQ",
       "title": "When a Narcissistic Boss Gets a Second Chance",
@@ -126,15 +135,6 @@
       "channel": "DoctorRamani",
       "publishedAt": "2026-11-04T16:00:12.000Z",
       "thumbnail": "https://i.ytimg.com/vi/9Cdot5fXpZs/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:p0yXjMl8Q5Y",
-      "title": "The Narcissist's Catch-22",
-      "videoId": "p0yXjMl8Q5Y",
-      "channel": "DoctorRamani",
-      "publishedAt": "2026-11-02T16:00:34.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/p0yXjMl8Q5Y/hqdefault.jpg",
       "tags": []
     },
     {

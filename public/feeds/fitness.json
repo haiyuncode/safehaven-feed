@@ -1,7 +1,16 @@
 {
   "topic": "fitness",
-  "generatedAt": "2026-11-30T05:27:22.600Z",
+  "generatedAt": "2026-11-30T17:55:59.575Z",
   "videos": [
+    {
+      "id": "yt:video:TaAJgXF5YAE",
+      "title": "30 Minute Shadow Boxing Shred - No Equipment | All Standing Workout | HIIT and Build up Combos",
+      "videoId": "TaAJgXF5YAE",
+      "channel": "NateBowerFitness",
+      "publishedAt": "2026-11-30T15:45:12.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/TaAJgXF5YAE/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:VB3xcNPx6OQ",
       "title": "60 Min | All Standing Boxing Workout | Follow Along | Nate Bower Fitness",
@@ -126,15 +135,6 @@
       "channel": "NateBowerFitness",
       "publishedAt": "2026-09-06T14:45:03.000Z",
       "thumbnail": "https://i.ytimg.com/vi/97UucshaCL8/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:kTGbyR6-wgM",
-      "title": "30 Min Full Boxing Workout - Boxing Conditioning For a LEAN Body",
-      "videoId": "kTGbyR6-wgM",
-      "channel": "NateBowerFitness",
-      "publishedAt": "2026-09-04T14:45:30.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/kTGbyR6-wgM/hqdefault.jpg",
       "tags": []
     }
   ],

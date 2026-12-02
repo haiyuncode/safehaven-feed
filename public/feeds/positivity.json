@@ -1,7 +1,16 @@
 {
   "topic": "positivity",
-  "generatedAt": "2026-12-01T08:15:10.226Z",
+  "generatedAt": "2026-12-02T09:52:12.885Z",
   "videos": [
+    {
+      "id": "yt:video:aINnqQ8SJtY",
+      "title": "Learning to accept yourself as you are right now is one of the best things you can do for yourself.",
+      "videoId": "aINnqQ8SJtY",
+      "channel": "Therapy in a Nutshell",
+      "publishedAt": "2026-12-01T10:00:19.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/aINnqQ8SJtY/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:dDoE14Duxr8",
       "title": "5 Levels of Boundaries for Difficult Family Members",
@@ -126,15 +135,6 @@
       "channel": "Therapy in a Nutshell",
       "publishedAt": "2026-07-05T10:00:26.000Z",
       "thumbnail": "https://i.ytimg.com/vi/KRqep0GjuzQ/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:80hWYKtJWMo",
-      "title": "Change Your Environment",
-      "videoId": "80hWYKtJWMo",
-      "channel": "Therapy in a Nutshell",
-      "publishedAt": "2026-07-04T10:00:29.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/80hWYKtJWMo/hqdefault.jpg",
       "tags": []
     }
   ],

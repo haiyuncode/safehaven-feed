@@ -1,7 +1,16 @@
 {
   "topic": "narcissism",
-  "generatedAt": "2026-12-05T14:57:57.687Z",
+  "generatedAt": "2026-12-05T23:39:36.845Z",
   "videos": [
+    {
+      "id": "yt:video:D13TGdKO-6I",
+      "title": "Is Narcissism Even Real?",
+      "videoId": "D13TGdKO-6I",
+      "channel": "DoctorRamani",
+      "publishedAt": "2026-12-05T16:00:18.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/D13TGdKO-6I/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:m5Yc28zCBGE",
       "title": "How to Rebuild Self-Compassion After a Narcissistic Relationship",
@@ -126,15 +135,6 @@
       "channel": "DoctorRamani",
       "publishedAt": "2026-11-09T16:00:04.000Z",
       "thumbnail": "https://i.ytimg.com/vi/7cZcawTt5kg/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:KCD8r_Nhpn8",
-      "title": "Why Narcissists WANT You to Think They're Misunderstood",
-      "videoId": "KCD8r_Nhpn8",
-      "channel": "DoctorRamani",
-      "publishedAt": "2026-11-07T16:00:16.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/KCD8r_Nhpn8/hqdefault.jpg",
       "tags": []
     },
     {

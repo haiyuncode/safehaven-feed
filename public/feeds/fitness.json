@@ -1,7 +1,16 @@
 {
   "topic": "fitness",
-  "generatedAt": "2026-12-07T05:30:07.899Z",
+  "generatedAt": "2026-12-07T17:59:44.914Z",
   "videos": [
+    {
+      "id": "yt:video:XwKmQqlBRu8",
+      "title": "I hurt the pad man | Boxing combo Pad man Training #boxing #mma",
+      "videoId": "XwKmQqlBRu8",
+      "channel": "NateBowerFitness",
+      "publishedAt": "2026-12-07T16:14:15.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/XwKmQqlBRu8/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:TaAJgXF5YAE",
       "title": "30 Minute Shadow Boxing Shred - No Equipment | All Standing Workout | HIIT and Build up Combos",
@@ -126,15 +135,6 @@
       "channel": "NateBowerFitness",
       "publishedAt": "2026-09-10T14:45:09.000Z",
       "thumbnail": "https://i.ytimg.com/vi/RACYeRf3Nw8/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:97UucshaCL8",
-      "title": "30-Min Shadow Boxing Core workout | Intense Calorie burn ( Shredded core and shoulders )",
-      "videoId": "97UucshaCL8",
-      "channel": "NateBowerFitness",
-      "publishedAt": "2026-09-06T14:45:03.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/97UucshaCL8/hqdefault.jpg",
       "tags": []
     }
   ],

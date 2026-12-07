@@ -1,7 +1,16 @@
 {
   "topic": "narcissism",
-  "generatedAt": "2026-12-07T05:30:07.282Z",
+  "generatedAt": "2026-12-07T17:59:44.452Z",
   "videos": [
+    {
+      "id": "yt:video:blM4l_grYlo",
+      "title": "When a Narcissist Shows Empathy, What’s the Catch?",
+      "videoId": "blM4l_grYlo",
+      "channel": "DoctorRamani",
+      "publishedAt": "2026-12-07T16:00:27.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/blM4l_grYlo/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:D13TGdKO-6I",
       "title": "Is Narcissism Even Real?",
@@ -126,15 +135,6 @@
       "channel": "DoctorRamani",
       "publishedAt": "2026-11-11T16:00:26.000Z",
       "thumbnail": "https://i.ytimg.com/vi/kJYp82nE-m4/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:7cZcawTt5kg",
-      "title": "How Narcissists Get What They Want Without Ever Asking",
-      "videoId": "7cZcawTt5kg",
-      "channel": "DoctorRamani",
-      "publishedAt": "2026-11-09T16:00:04.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/7cZcawTt5kg/hqdefault.jpg",
       "tags": []
     },
     {

@@ -1,7 +1,16 @@
 {
   "topic": "fitness",
-  "generatedAt": "2026-12-14T11:47:08.453Z",
+  "generatedAt": "2026-12-15T09:13:51.282Z",
   "videos": [
+    {
+      "id": "yt:video:KCIIwmX_0_A",
+      "title": "20 Minute | All Standing | Shadow Boxing and Conditioning | No Equipment | Shred in 2027",
+      "videoId": "KCIIwmX_0_A",
+      "channel": "NateBowerFitness",
+      "publishedAt": "2026-12-14T15:45:31.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/KCIIwmX_0_A/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:XwKmQqlBRu8",
       "title": "Boxing Pad Work 🥊 Road to One More Test",
@@ -126,15 +135,6 @@
       "channel": "NateBowerFitness",
       "publishedAt": "2026-09-18T14:45:22.000Z",
       "thumbnail": "https://i.ytimg.com/vi/ov5bY2bUt5I/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:RACYeRf3Nw8",
-      "title": "30-Min Energetic Heavy Bag Workout ( Burn FAT release Tension )",
-      "videoId": "RACYeRf3Nw8",
-      "channel": "NateBowerFitness",
-      "publishedAt": "2026-09-10T14:45:09.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/RACYeRf3Nw8/hqdefault.jpg",
       "tags": []
     }
   ],

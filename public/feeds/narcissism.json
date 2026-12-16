@@ -1,7 +1,16 @@
 {
   "topic": "narcissism",
-  "generatedAt": "2026-12-16T05:26:35.610Z",
+  "generatedAt": "2026-12-16T16:31:34.326Z",
   "videos": [
+    {
+      "id": "yt:video:rIRHmdPrTL8",
+      "title": "When Good Qualities Hide Toxic Intentions",
+      "videoId": "rIRHmdPrTL8",
+      "channel": "DoctorRamani",
+      "publishedAt": "2026-12-16T16:00:04.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/rIRHmdPrTL8/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:WHxGu76YSMw",
       "title": "The Cruel Philosophy of a Narcissist Who Can Never Be Wrong",
@@ -126,15 +135,6 @@
       "channel": "DoctorRamani",
       "publishedAt": "2026-11-18T16:00:33.000Z",
       "thumbnail": "https://i.ytimg.com/vi/GBdY0GLfAP4/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:rpH57A3NluE",
-      "title": "How to Heal from the INJUSTICE of Narcissistic Relationships",
-      "videoId": "rpH57A3NluE",
-      "channel": "DoctorRamani",
-      "publishedAt": "2026-11-16T17:28:37.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/rpH57A3NluE/hqdefault.jpg",
       "tags": []
     },
     {

@@ -1,7 +1,16 @@
 {
   "topic": "fitness",
-  "generatedAt": "2026-12-22T13:15:44.941Z",
+  "generatedAt": "2026-12-22T22:39:47.185Z",
   "videos": [
+    {
+      "id": "yt:video:XrGh8s0YCZ8",
+      "title": "10 Minute | INTENSE Fat Burning Boxing Workout ( No Floor work )",
+      "videoId": "XrGh8s0YCZ8",
+      "channel": "NateBowerFitness",
+      "publishedAt": "2026-12-22T14:00:07.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/XrGh8s0YCZ8/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:KCIIwmX_0_A",
       "title": "20 Minute | All Standing | Shadow Boxing and Conditioning | No Equipment | Shred in 2027",
@@ -126,15 +135,6 @@
       "channel": "NateBowerFitness",
       "publishedAt": "2026-09-25T14:45:09.000Z",
       "thumbnail": "https://i.ytimg.com/vi/K4zNEMktnSg/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:ov5bY2bUt5I",
-      "title": "20 Min HIIT Shadow Boxing Workout ( Lean out fast HIIT Training )",
-      "videoId": "ov5bY2bUt5I",
-      "channel": "NateBowerFitness",
-      "publishedAt": "2026-09-18T14:45:22.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/ov5bY2bUt5I/hqdefault.jpg",
       "tags": []
     }
   ],

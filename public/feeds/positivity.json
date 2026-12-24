@@ -1,7 +1,16 @@
 {
   "topic": "positivity",
-  "generatedAt": "2026-12-24T13:00:05.995Z",
+  "generatedAt": "2026-12-24T22:22:52.880Z",
   "videos": [
+    {
+      "id": "yt:video:2dbeV06L3AQ",
+      "title": "What to Do When Trauma Comes Back",
+      "videoId": "2dbeV06L3AQ",
+      "channel": "Therapy in a Nutshell",
+      "publishedAt": "2026-12-24T14:00:25.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/2dbeV06L3AQ/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:KkMo2_l3y4o",
       "title": "The Brain Science of ADHD + Emotional Dysregulation",
@@ -126,15 +135,6 @@
       "channel": "Therapy in a Nutshell",
       "publishedAt": "2026-08-06T12:17:57.000Z",
       "thumbnail": "https://i.ytimg.com/vi/ShZKdJF95P8/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:lOpma22SiXk",
-      "title": "This Thinking Pattern Makes Everything Feel Worse - Overgeneralization-  Emotion Regulation 2/30",
-      "videoId": "lOpma22SiXk",
-      "channel": "Therapy in a Nutshell",
-      "publishedAt": "2026-07-21T13:00:09.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/lOpma22SiXk/hqdefault.jpg",
       "tags": []
     }
   ],

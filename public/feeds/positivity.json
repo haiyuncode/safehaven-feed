@@ -1,7 +1,16 @@
 {
   "topic": "positivity",
-  "generatedAt": "2026-12-28T15:14:40.689Z",
+  "generatedAt": "2026-12-29T01:23:48.607Z",
   "videos": [
+    {
+      "id": "yt:video:oIaF9V9rKcY",
+      "title": "There are two different clocks after a trigger…",
+      "videoId": "oIaF9V9rKcY",
+      "channel": "Therapy in a Nutshell",
+      "publishedAt": "2026-12-28T18:00:11.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/oIaF9V9rKcY/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:2dbeV06L3AQ",
       "title": "What to Do When Trauma Comes Back",
@@ -126,15 +135,6 @@
       "channel": "Therapy in a Nutshell",
       "publishedAt": "2026-08-20T13:00:02.000Z",
       "thumbnail": "https://i.ytimg.com/vi/mxrvaHZqi0M/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:ShZKdJF95P8",
-      "title": "ADHD and Hormones - The Massive Impact on Women with ADHD",
-      "videoId": "ShZKdJF95P8",
-      "channel": "Therapy in a Nutshell",
-      "publishedAt": "2026-08-06T12:17:57.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/ShZKdJF95P8/hqdefault.jpg",
       "tags": []
     }
   ],

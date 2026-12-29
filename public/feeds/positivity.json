@@ -1,7 +1,16 @@
 {
   "topic": "positivity",
-  "generatedAt": "2026-12-29T14:19:04.334Z",
+  "generatedAt": "2026-12-29T22:57:53.847Z",
   "videos": [
+    {
+      "id": "yt:video:oEIKHkNc3QE",
+      "title": "4 Ways You Smushed Your Motivation",
+      "videoId": "oEIKHkNc3QE",
+      "channel": "Therapy in a Nutshell",
+      "publishedAt": "2026-12-29T22:24:38.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/oEIKHkNc3QE/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:oIaF9V9rKcY",
       "title": "There are two different clocks after a trigger…",
@@ -126,15 +135,6 @@
       "channel": "Therapy in a Nutshell",
       "publishedAt": "2026-09-03T13:00:00.000Z",
       "thumbnail": "https://i.ytimg.com/vi/z-OW1AO0oC4/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:mxrvaHZqi0M",
-      "title": "How I dealt with Performance Anxiety (as an \"Anxiety Expert\")",
-      "videoId": "mxrvaHZqi0M",
-      "channel": "Therapy in a Nutshell",
-      "publishedAt": "2026-08-20T13:00:02.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/mxrvaHZqi0M/hqdefault.jpg",
       "tags": []
     }
   ],

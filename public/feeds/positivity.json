@@ -1,7 +1,16 @@
 {
   "topic": "positivity",
-  "generatedAt": "2026-12-30T04:23:08.085Z",
+  "generatedAt": "2026-12-30T13:28:28.672Z",
   "videos": [
+    {
+      "id": "yt:video:FbnmwHhAJR4",
+      "title": "Regulating Habit for Trauma Behavior",
+      "videoId": "FbnmwHhAJR4",
+      "channel": "Therapy in a Nutshell",
+      "publishedAt": "2026-12-30T04:00:13.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/FbnmwHhAJR4/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:oEIKHkNc3QE",
       "title": "4 Ways You Smushed Your Motivation",
@@ -22,7 +31,7 @@
     },
     {
       "id": "yt:video:2dbeV06L3AQ",
-      "title": "What to Do When Trauma Comes Back",
+      "title": "The ONE thing that keeps Trauma Stuck",
       "videoId": "2dbeV06L3AQ",
       "channel": "Therapy in a Nutshell",
       "publishedAt": "2026-12-24T14:00:25.000Z",
@@ -126,15 +135,6 @@
       "channel": "Therapy in a Nutshell",
       "publishedAt": "2026-09-17T13:00:12.000Z",
       "thumbnail": "https://i.ytimg.com/vi/beyP41amFTg/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:z-OW1AO0oC4",
-      "title": "When you feel completely worthless",
-      "videoId": "z-OW1AO0oC4",
-      "channel": "Therapy in a Nutshell",
-      "publishedAt": "2026-09-03T13:00:00.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/z-OW1AO0oC4/hqdefault.jpg",
       "tags": []
     }
   ],

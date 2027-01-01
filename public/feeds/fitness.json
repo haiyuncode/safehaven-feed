@@ -1,7 +1,16 @@
 {
   "topic": "fitness",
-  "generatedAt": "2027-01-01T14:15:56.432Z",
+  "generatedAt": "2027-01-01T23:03:46.701Z",
   "videos": [
+    {
+      "id": "yt:video:4jXSje-gGv0",
+      "title": "Start 2027 with Purpose - Live 60:00 Boxing Workout w Nate Bower Fitness TODAY January 1st 2pm EST",
+      "videoId": "4jXSje-gGv0",
+      "channel": "NateBowerFitness",
+      "publishedAt": "2027-01-01T18:45:08.000Z",
+      "thumbnail": "https://i.ytimg.com/vi/4jXSje-gGv0/hqdefault.jpg",
+      "tags": []
+    },
     {
       "id": "yt:video:XrGh8s0YCZ8",
       "title": "10:00 | NO Floor Work | INTENSE | Fat Burning Boxing Workout",
@@ -126,15 +135,6 @@
       "channel": "NateBowerFitness",
       "publishedAt": "2026-09-30T14:45:27.000Z",
       "thumbnail": "https://i.ytimg.com/vi/fjBECU6Vtqs/hqdefault.jpg",
-      "tags": []
-    },
-    {
-      "id": "yt:video:K4zNEMktnSg",
-      "title": "60 Minutes | All punching No Legs | No Equipment Boxing Workout | Nate Bower Fitness | Shred",
-      "videoId": "K4zNEMktnSg",
-      "channel": "NateBowerFitness",
-      "publishedAt": "2026-09-25T14:45:09.000Z",
-      "thumbnail": "https://i.ytimg.com/vi/K4zNEMktnSg/hqdefault.jpg",
       "tags": []
     }
   ],
